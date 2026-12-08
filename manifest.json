@@ -1,0 +1,22 @@
+
+{
+  "id": "./",
+  "name": "Nexora Digital",
+  "short_name": "Nexora",
+  "description": "Agencia de soluciones digitales y tecnología.",
+  "lang": "es-MX",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b1020",
+  "theme_color": "#0b1020",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
